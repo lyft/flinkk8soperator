@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This project is no longer maintained.**
+>
+> Lyft has stopped using `flinkk8soperator` and moved to the [Apache Flink Kubernetes Operator](https://github.com/apache/flink-kubernetes-operator). Lyft will not fix bugs, review pull requests, or publish releases for this repository.
+>
+> If you depend on this operator, you would need to fork the repository and maintain your fork.
+
 [![Current Release](https://img.shields.io/github/release/lyft/flinkk8soperator.svg)](https://github.com/lyft/flinkk8soperator/releases/latest)
 [![Build Status](https://travis-ci.org/lyft/flinkk8soperator.svg?branch=master)](https://travis-ci.org/lyft/flinkk8soperator)
 [![GoDoc](https://godoc.org/github.com/lyft/flinkk8soperator?status.svg)](https://godoc.org/github.com/lyft/flinkk8soperator)
@@ -15,10 +22,9 @@ FlinkK8sOperator is a [Kubernetes operator](https://coreos.com/operators/) that 
 
 ## Project Status
 
-*Beta*
+*Not maintained*
 
-The operator is in use for some less-critical jobs at Lyft. At this point the focus is on testing and stability. While in 
-Beta, we will attempt to limit the number of backwards-incompatible changes, but they may still occur as necessary. 
+Lyft does not use or maintain this operator. Refer to the notice at the top of this file.
 
 ## Prerequisites
 * Version >= 1.10 of Kubernetes (versions < 1.13 require `--feature-gates=CustomResourceSubresources=true`)
